@@ -1,0 +1,6 @@
+{
+  "name": "Michael Balyan — 3D Interactive CV Room",
+  "description": "Explore Michael Balyan's interactive 3D developer room, CV stand, framed portrait, bookshelf, live games, and launchable rocket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
