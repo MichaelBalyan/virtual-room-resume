@@ -60,7 +60,7 @@ export function TitleOverlay({ onStart }: TitleOverlayProps) {
           {PROFILE.displayName}
         </h1>
         <p className="mt-3 text-lg font-medium text-[#e5a055]">
-          {PROFILE.role} · {PROFILE.specialty}
+          {PROFILE.role}
         </p>
         <p className="mt-4 max-w-md text-[15px] leading-relaxed text-[#cfc6ba]">
           Step inside an interactive 3D studio room. Click the monitors, bookshelf, CV stand, framed portrait, phone, switches, or rocket to explore everything up close.

@@ -252,7 +252,7 @@ export function createPrimaryMonitorTexture(anisotropy: number): LiveMonitorCanv
     'public class DeveloperProfile {',
     '  private final String name = "Michael Balyan";',
     '  private final String role = "Software Developer";',
-    '  private final String focus = "Vibe Coding · AI";',
+    '  private final String focus = "Java · OOP · AI";',
     '  private final String school = "YSCI (2023-2027)";',
     '  private final String city = "Yerevan, Armenia";',
     '',
@@ -299,7 +299,7 @@ export function createPrimaryMonitorTexture(anisotropy: number): LiveMonitorCanv
 
     ctx.font = '500 26px "DM Sans", sans-serif';
     ctx.fillStyle = '#e59a4b';
-    ctx.fillText(`${PROFILE.role}  ·  ${PROFILE.specialty}  ·  ${PROFILE.location}`, 66, 180);
+    ctx.fillText(`${PROFILE.role}  ·  ${PROFILE.location}`, 66, 180);
 
     // Code block with gentle cursor blink
     ctx.font = '400 21px "JetBrains Mono", monospace';

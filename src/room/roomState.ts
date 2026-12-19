@@ -77,7 +77,7 @@ export const ALL_STATIONS: StationMeta[] = [
   {
     id: 'rocket',
     label: 'Rocket',
-    shortHint: 'Launchable model · Vibe Coding lab',
+    shortHint: 'Launchable model · Future goals & AI lab',
     objectName: 'Interactive Rocket',
   },
   {

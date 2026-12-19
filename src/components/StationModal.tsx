@@ -47,7 +47,7 @@ export function StationModal({
     projects: { kicker: 'Secondary Monitor & Posters', heading: 'Games & Java Projects' },
     shelf: { kicker: 'Bookshelf Archive', heading: 'Education, Stack & Languages' },
     portrait: { kicker: 'Wall Gallery Frame', heading: PROFILE.displayName },
-    rocket: { kicker: 'Interactive Display', heading: 'Vibe Coding & Next Lab' },
+    rocket: { kicker: 'Interactive Display', heading: 'Next Goals & AI Lab' },
     contact: { kicker: 'Smartphone Dock', heading: 'Get in Touch' },
   };
 
@@ -94,7 +94,7 @@ export function StationModal({
           {station === 'profile' && (
             <div className="space-y-6">
               <div className="text-sm font-medium text-[#c8bfb4]">
-                {PROFILE.role} · {PROFILE.specialty} · {PROFILE.location}
+                {PROFILE.role} · {PROFILE.location}
               </div>
 
               <p className="text-[15px] leading-relaxed text-[#e6dfd6]">
@@ -203,7 +203,7 @@ export function StationModal({
                         {PROFILE.displayName}
                       </div>
                       <div className="text-sm font-medium text-[#475569]">
-                        {PROFILE.role} · {PROFILE.specialty}
+                        {PROFILE.role}
                       </div>
                     </div>
 
@@ -373,7 +373,7 @@ export function StationModal({
 
               <div className="space-y-4">
                 <div className="text-sm font-medium text-[#e5a055]">
-                  {PROFILE.role} · {PROFILE.specialty}
+                  {PROFILE.role} · {PROFILE.location}
                 </div>
                 <p className="text-[15px] leading-relaxed text-[#e6dfd6]">
                   {PROFILE.about}
@@ -389,7 +389,7 @@ export function StationModal({
             <div className="space-y-6">
               <div className="flex flex-col gap-4 border-b border-[rgba(244,239,232,0.12)] pb-5 sm:flex-row sm:items-center sm:justify-between">
                 <p className="max-w-md text-sm leading-relaxed text-[#cfc6ba]">
-                  What is next on the launchpad — blending strong Java OOP fundamentals with AI-assisted Vibe Coding to ship real products and finish YSCI in 2027.
+                  What is next on the launchpad — blending strong Java OOP fundamentals with modern AI tools to ship real products and finish YSCI in 2027.
                 </p>
                 <button
                   type="button"

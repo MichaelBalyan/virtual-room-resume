@@ -266,7 +266,7 @@ export default function App() {
               {PROFILE.displayName}
             </div>
             <div className="mt-0.5 text-xs text-[#d4a16a]">
-              {PROFILE.role} · {PROFILE.specialty}
+              {PROFILE.role}
             </div>
           </div>
 

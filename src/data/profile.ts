@@ -31,7 +31,6 @@ export const PROFILE = {
   displayName: 'Michael Balyan',
   legalName: 'Mikayel Balyan',
   role: 'Software Developer',
-  specialty: 'Vibe Coding',
   location: 'Yerevan, Armenia',
   address: 'Armenia, Yerevan, Melkumov str.',
   email: 'balyan.michael@gmail.com',
@@ -102,7 +101,7 @@ export const PROFILE = {
       id: 'airslash',
       title: 'AirSlash',
       category: 'AI-Built Web Game',
-      stack: 'Vibe Coding · Web Arcade',
+      stack: 'AI-Assisted · Web Arcade',
       description:
         'Fast-paced browser arcade game built with AI-assisted iteration, designed for responsive slicing action and immediate playability.',
       url: 'https://airslash-game.netlify.app/',
@@ -113,7 +112,7 @@ export const PROFILE = {
       id: '2048-flow',
       title: '2048 Flow',
       category: 'AI-Built Web Game',
-      stack: 'Vibe Coding · Puzzle Game',
+      stack: 'AI-Assisted · Puzzle Game',
       description:
         'Fluid browser edition of the classic 2048 number-merging puzzle crafted through AI-assisted prototyping and polish.',
       url: 'https://2048-flow-game.netlify.app/',
@@ -156,7 +155,7 @@ export const PROFILE = {
     },
     {
       id: 'ai',
-      title: 'AI-Powered Vibe Coding Labs',
+      title: 'AI-Assisted Development Labs',
       timeframe: 'Ongoing',
       detail: 'Shipping interactive games and experimental web tools by pairing OOP fundamentals with modern AI workflows.',
     },
